@@ -1,0 +1,78 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif; /* default font */
+}
+
+/* Navbar */
+#navbar {
+  position: fixed;   
+  width: 100%;
+  top: 0;
+  background-color: transparent;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  transition: 0.3s;
+}
+
+
+
+/* Logo */
+.logo {
+  color: white;
+}
+
+/* Menu */
+.nav-menu {
+  list-style: none;
+  display: flex;
+}
+
+.nav-menu li {
+  margin: 0 15px;
+}
+
+/* Links */
+.nav-menu a {
+  text-decoration: none;
+  color: white;
+  transition: 0.3s;
+  position: relative;
+}
+
+/* 🔥 Hover Effect (Font + Color + Style change) */
+.nav-menu a:hover {
+  color: rgb(0, 225, 255);
+  font-family: 'Playfair Display', serif; /* font changes */
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Underline animation */
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -5px;
+  background-color: rgb(0, 225, 255);
+  transition: 0.5s;
+}
+.nav-menu a:hover::after {
+  width: 100%;
+}
+.section {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+
+#home { background: #1e1e2f; color: white; }
+#about { background: #81A6C6; color: white;}
+#services { background: #FF7070;color: white; }
+#contact { background: #F57799; color: white; }

@@ -1,0 +1,109 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+h1 {
+  color: #4a47a3;
+}
+
+/* Input Section */
+.input-section input {
+  padding: 10px;
+  margin: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.input-section button {
+  padding: 10px 15px;
+  background: #4a47a3;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.input-section button:hover {
+  background: #372f8a;
+}
+
+/* Task Item */
+li {
+  list-style: none;
+  background: #f4f4f4;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  transition: 0.3s;
+}
+
+li:hover {
+  background: #e0e0ff;
+}
+
+/* Completed Task */
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* Buttons Container */
+.task-buttons {
+  margin-top: 10px;
+}
+
+/* Individual Buttons */
+.task-buttons button {
+  padding: 6px 10px;
+  margin: 3px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Complete Button */
+.task-buttons button:nth-child(1) {
+  background: #28a745;
+  color: white;
+}
+
+.task-buttons button:nth-child(1):hover {
+  background: #218838;
+}
+
+/* Edit Button */
+.task-buttons button:nth-child(2) {
+  background: #ffc107;
+  color: black;
+}
+
+.task-buttons button:nth-child(2):hover {
+  background: #e0a800;
+}
+
+/* Delete Button */
+.task-buttons button:nth-child(3) {
+  background: #dc3545;
+  color: white;
+}
+
+.task-buttons button:nth-child(3):hover {
+  background: #c82333;
+}
